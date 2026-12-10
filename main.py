@@ -1,0 +1,2 @@
+import capcao
+capcao.main()
